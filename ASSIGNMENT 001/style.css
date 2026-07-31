@@ -1,31 +1,114 @@
+/* Body */
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8f0;
+}
+
+/* Header */
 header{
-    background-color: rgb(71, 171, 154);
+    background-color: #3f7263;
+    padding: 20px;
+    text-align: center;
 }
-button{
-    display: flex;
-    justify-content: end;
-    list-style:inline ;
+/* Navigation Buttons */
+
 }
-
-
-
-
-
-
-
-
-nav{
-    background:#555;
+/* Deals navigation */
+nav td{
+    background-color: aqua;
 }
 
+nav button:hover{
+    background-color: red;
+}
+
+nav button a{
+
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Menu Navigation */
 nav ul{
-    display:flex;
-    justify-content:center;
-    list-style:none;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px;
+    background-color: #333;
 }
 
 nav ul li{
-    color:white;
-    padding:18px 30px;
-    font-weight:bold;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav ul li:hover{
+    color: rgb(98, 79, 43);
+}
+
+/* Headings */
+h1,h2,h3,h4,h5,h6{
+    text-align: center;
+    color: darkred;
+    margin-top: 30px;
+}
+
+/* Table */
+table{
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px 30px;
+    background-color: orange;
+    color: white;
+}
+
+/* Lists */
+ol,ul{
+    width: 70%;
+    margin: auto;
+}
+
+li{
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+/* Paragraphs */
+p{
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ADD Buttons */
+button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-left: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+/* Footer Section */
+h6 + p{
+    color: red;
+    font-weight: bold;
+}
+
+/* Add to Cart */
+h3:last-of-type{
+    color: green;
 }
