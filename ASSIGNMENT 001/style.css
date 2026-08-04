@@ -42,12 +42,6 @@ nav ul li a:hover{
 /* Mobile */
 @media (max-width:768px){
 
-    header{
-        flex-direction:column;
-        gap:15px;
-        padding:20px;
-    }
-
     nav ul{
         flex-direction:column;
         text-align:center;
@@ -173,10 +167,7 @@ button:hover{
 }
 
 /* Sections */
-section{
-    width:90%;
-    max-width:1200px;
-    margin:40px auto;
+section{px auto;
 }
 
 section h2{
